@@ -34,7 +34,7 @@ PARTS = {
     16: ("Act 4, scene 5", "", (4, 5), (4, 5)),
     17: ("Act 4, scenes 6–7, and the author's closing lines", "", (4, 6), (5, 0)),
 }
-PLAN = "Parts 2–17 (the four acts of the play) are not translated yet."
+PLAN = "Parts 10–17 (Act 3, scene 2, to the end of the play) are in translation."
 
 PAGES = {}
 
@@ -78,7 +78,7 @@ each was checked against the Hebrew text of the verse. Verse numbers are those o
 WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
         "title": "Moses Ḥayyim Luzzatto, *Migdal Oz*", "short_title": "*Migdal Oz*",
         "title_he": TITLE_HE, "author": "Moses Ḥayyim Luzzatto (Ramḥal, 1707–1746)", "source_lang": "Hebrew",
-        "status_label": "In progress · the front matter and the prologue",
+        "status_label": "In progress · Acts 1–2 and Act 3, scene 1, of 4 acts",
         "start": "part-01.html", "start_label": "The dedication",
         "summary": "Ramḥal's allegorical wedding play of the closed tower and the king's daughter: Hebrew verse with "
                    "an English translation line by line.",

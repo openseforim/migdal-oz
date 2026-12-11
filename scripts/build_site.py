@@ -2,6 +2,7 @@
 
 Usage: py -3.13 scripts/build_site.py              the whole reader
        py -3.13 scripts/build_site.py --show NN    print the Hebrew of part NN as the build sees it
+       MAXPART=9 py -3.13 scripts/build_site.py    only parts 1-9 (while later parts are in translation)
        py -3.13 scripts/build_site.py --check NN   check part NN (counts, note calls, ⚠ marks); writes no file
 The parts that the verse readers share are in openseforim-site/tools/oslib.py ("line-aligned readers").
 
@@ -16,6 +17,7 @@ Inputs (in data/):
 The script stops if the English and Hebrew block or line counts do not agree, or if a note call has no note.
 """
 import html
+import os
 import json
 import re
 import unicodedata
@@ -253,7 +255,7 @@ def main():
         return part_page(int(sys.argv[2]), ed_he, ed_en, write=False)
     background_page()
     for k in list(C.PARTS):
-        if (ROOT / "data" / f"part-{k:02d}.en.txt").exists():
+        if (ROOT / "data" / f"part-{k:02d}.en.txt").exists() and k <= int(os.environ.get("MAXPART", 99)):
             part_page(k, ed_he, ed_en)
         else:
             print(f"part {k}: no English yet, left out")
