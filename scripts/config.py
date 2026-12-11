@@ -22,24 +22,26 @@ PARTS = {
     4: ("Act 1, scene 4", "Eri the sorcerer", (1, 4), (1, 4)),
     5: ("Act 2, scene 1", "Shimei, and then Adah", (2, 0), (2, 1)),
     6: ("Act 2, scene 2", "Zifah, Kabul, and then Ayah in hunting dress", (2, 2), (2, 2)),
-    7: ("Act 2, scene 3", "", (2, 3), (2, 3)),
-    8: ("Act 2, scene 4", "", (2, 4), (2, 4)),
+    7: ("Act 2, scene 3", "Adah and Shelomit in Shelomit's garden", (2, 3), (2, 3)),
+    8: ("Act 2, scene 4", "Eri, dressed as a poor man, seizes Adah; she leads him to the cave, and he falls into the pit", (2, 4), (2, 4)),
     9: ("Act 3, scene 1", "Shalom and Shimei, and then Shelomit", (3, 0), (3, 1)),
-    10: ("Act 3, scene 2", "", (3, 2), (3, 2)),
-    11: ("Act 3, scenes 3–4", "", (3, 3), (3, 4)),
-    12: ("Act 3, scenes 5–7", "", (3, 5), (3, 7)),
-    13: ("Act 4, scenes 1–2", "", (4, 0), (4, 2)),
+    10: ("Act 3, scene 2", "Shelomit, and then Adah", (3, 2), (3, 2)),
+    11: ("Act 3, scenes 3–4", "Ram on his throne and his three wise men, and then Heman the seer: the king's dream; Bat-Shua and Adah", (3, 3), (3, 4)),
+    12: ("Act 3, scenes 5–7", "Mishma and Ayah; Adah and Shalom; Zifah and Ayah in Zifah's house", (3, 5), (3, 7)),
+    13: ("Act 4, scenes 1–2", "Bat-Shua brings the gift to Zifah and Ram; the king's army seizes Shelomit", (4, 0), (4, 2)),
     14: ("Act 4, scene 3", "Shalom, Shimei, and his three friends, Ezbon and Shuni among them", (4, 3), (4, 3)),
-    15: ("Act 4, scene 4", "", (4, 4), (4, 4)),
-    16: ("Act 4, scene 5", "", (4, 5), (4, 5)),
-    17: ("Act 4, scenes 6–7, and the author's closing lines", "", (4, 6), (5, 0)),
+    15: ("Act 4, scene 4", "Shalom walks alone to the square of the city, and the echo answers him; Shelomit is brought out in fetters", (4, 4), (4, 4)),
+    16: ("Act 4, scene 5", "Shalom bound in the square before Ram; Heman comes; Zifah is questioned", (4, 5), (4, 5)),
+    17: ("Act 4, scenes 6–7, and the author's closing lines", "Adah and Shimei; the singers, and the last chorus; the author's closing lines", (4, 6), (5, 0)),
 }
-PLAN = "Parts 10–17 (Act 3, scene 2, to the end of the play) are in translation."
+PLAN = ""
 
 PAGES = {}
 
 # Typing faults of the Project Ben-Yehuda text (wrong, right). Each must be found once.
-FIXES = []
+FIXES = [
+    ('"הר:"', '"הד:"'),   # Act 4, scene 4: the echo (hed), as notes 268 and 270 of the edition say
+]
 
 ABOUT = """Moses Ḥayyim Luzzatto (Ramḥal; Padua 1707 – Acre 1746), the author of <i>Mesillat Yesharim</i>, wrote
 <i>Migdal Oz</i> ("Tower of Strength"), also named <i>Tummat Yesharim</i> ("The Integrity of the Upright"), at about
@@ -78,7 +80,7 @@ each was checked against the Hebrew text of the verse. Verse numbers are those o
 WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
         "title": "Moses Ḥayyim Luzzatto, *Migdal Oz*", "short_title": "*Migdal Oz*",
         "title_he": TITLE_HE, "author": "Moses Ḥayyim Luzzatto (Ramḥal, 1707–1746)", "source_lang": "Hebrew",
-        "status_label": "In progress · Acts 1–2 and Act 3, scene 1, of 4 acts",
+        "status_label": "Complete · 4 acts, 2,829 rows of verse",
         "start": "part-01.html", "start_label": "The dedication",
         "summary": "Ramḥal's allegorical wedding play of the closed tower and the king's daughter: Hebrew verse with "
                    "an English translation line by line.",

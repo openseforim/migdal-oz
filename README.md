@@ -5,8 +5,8 @@ A reader of Ramḥal's allegorical wedding play *Migdal Oz* ("Tower of Strength"
 English. Part of [Open Seforim](https://openseforim.org/). Candidate issue:
 [openseforim/candidates#1](https://github.com/openseforim/candidates/issues/1).
 
-State on 11-Dec-2026: project set up; part 1 of 17 translated (the dedication, the story of the parable, the
-speakers, the prologue); parts 2–17 (the four acts) are in translation. Reader: <https://openseforim.org/migdal-oz/>.
+State on 11-Dec-2026: the whole play is translated (17 parts: part 1 by Claude in the session, parts 2–17 by 16
+Claude subagents from `BRIEF.md`). Reader: <https://openseforim.org/migdal-oz/>.
 
 ## Text
 
@@ -39,8 +39,16 @@ The build needs `..\openseforim-site\tools\` (the shared library `oslib.py` and 
    they are certain from the Hebrew itself.
 3. **Note calls.** In the typed text five note numbers were called two times (39, 159, 204, 211, 265), and some
    calls had left-over brackets. `CALL_FIXES` in `extract_hebrew.py` keeps each call at the line that its note
-   explains. The five calls that were taken out may stand for notes that are missing from the typed text.
-4. **Speaker headings** `הר:` (Act 4, scene 4) and `שם:` (Act 4, scene 5): most likely typing faults for `רם:`.
+   explains. The five calls that were taken out may stand for notes that are missing from the typed text. Some
+   cross-references between the notes do not agree with their numbers (notes 81, 116, 117, 143, 160, 165, 212,
+   216, 245, 247), and notes 225 and 291 are damaged; they are translated as they stand.
+4. **Speaker headings.** `הר:` (Act 4, scene 4) is corrected to `הד:` (the echo; notes 268 and 270 say so).
+   `שם:` (Act 4, scene 5) is translated "Ram:" with a ⚠ note; the Hebrew is not changed. Act 2, scene 3 has two
+   places where a heading is missing or one row too low (⚠ notes of part 7).
 5. **Names.** The reader uses Shalom, Shelomit, Zifah, Ayah, Adah, Eri, Ram (not the forms of the English Bible:
    Shelomith, Ziphah, Aiah). The owner can change this in one place before the other parts are translated.
-6. The introduction (`BACKGROUND.md`), the blog post and the Zenodo record are not started.
+6. **End of the typed text.** After the author's closing lines the typed text has the heading of the notes and two
+   broken pieces of notes; the reader keeps the heading (with the call of note 311) and leaves out the two pieces.
+7. **Typing faults.** 43 faults that are certain from the Hebrew itself are corrected (`data\part-NN.fixes.json`);
+   the translators' reports name more doubtful points, which are ⚠ notes.
+8. The introduction (`BACKGROUND.md`), the blog post and the Zenodo record are not started.

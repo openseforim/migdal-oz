@@ -81,6 +81,7 @@ def parse():
         cur["lines"].append(text)
 
     open_stage = None
+    tail_done = False
     after_scene = False   # between a scene heading and its first speaker: the list of who is on stage
     for l in raw_lines():
         if not l:
@@ -118,7 +119,10 @@ def parse():
             act, scene = 5, 0
             continue
         if act == 5:
+            if tail_done:        # two broken pieces of the notes, left in the typed text after the heading
+                continue
             add("prose", l)
+            tail_done = l.startswith("הֶעָרוֹת")   # "Notes to the play": the heading of the notes, with the call of note 311
             continue
         bare = clean(l)[0]
         letters = len(re.findall("[\u05d0-\u05ea]", l))
