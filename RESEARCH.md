@@ -307,3 +307,57 @@ R = read (at least the part named), C = only seen cited.
   "the holy Midrash"; the passage is in the Zohar, Mishpatim), but no scholar opened here names the Zohar.
 - **Death year**: the index says "Acre 1746" (EJ, Treccani 6-May-1746); the JE gives 6-May-1747. Keep 1746 and do not
   change it from the JE alone.
+
+## 10. What the GPT search added (11-Dec-2026)
+
+The owner ran `GPT-SEARCH-PROMPT.md`; the answer is in `GPT-SEARCH-ANSWER.md`. Each item below says whether it was
+opened again in this session.
+
+**Verified here (page opened in the browser, text read):**
+
+- **The Zohar source is named in print.** F. Lachower, "משל ה'מגדל'" ([Ben-Yehuda 53293](https://benyehuda.org/read/53293)):
+  "המשל הזה אינו נמצא במדרש, אבל נמצא ב'מדרש קדוש', כמו שיש וכינו את הזהר ... (זהר משפטים, דף צ"ט, ע"א)"; he reads
+  the play as part of Luzzatto's "war for the Kabbalah", with a hero of "the hidden Torah". And "בשער המגדל"
+  ([Ben-Yehuda 52650](https://benyehuda.org/read/52650); in *Al Gevul ha-Yashan ve-ha-Ḥadash*, Jerusalem: Mosad
+  Bialik, 1951, per GPT): Luzzatto calls the Zohar "מדרש קדוש" in another place too, and his circle's rules use the
+  same name; a note gives "זהר ח"ב, דף צ"ט ע"א". This settles §7.1. (The Sefaria file has the mark "(צ"ה ע"א)" inside
+  the paragraph; Lachower's leaf, 99a, is the reference to give.)
+- **Date.** Lachower, "בשער המגדל", note: the date cannot be fixed while the wedding date is unknown, but the play
+  was written "בין שנת תפ"ו לשנת תפ"ט" (1726–1729): the dedication adds זצוק"ל to the name of the bride's father,
+  who died in 5486 (Luzzatto's printed elegy, Venice 5486), and a letter of Luzzatto to Isaiah Bassan of 26 Tevet
+  5490 is glad about the circumcision of his son's child. So "1727" (Ginzburg) is approximate. Lachower calls the
+  groom "רעו של רמח"ל" (his friend).
+- **Two manuscripts in 1837.** S. D. Luzzatto, letters to M. Letteris ([Ben-Yehuda 57091](https://benyehuda.org/read/57091)).
+  (a) Postscript of a letter of Adar I 5597: Luzzatto has in manuscript "ס' מגדל עוז כעין לישרים תהלה"; two years
+  before, a bookseller, "אליעזר שמו וכנויו I. Cohen", brought it to Shadal, who corrected the copying errors, added
+  the vowel points and wrote "כשמנים הערות"; he kept no copy; Cohen later sold it to a bookseller in Pressburg or
+  Pest. Shadal asks Letteris to find it and print it. (b) A later letter (GPT: 17 Sivan 5597, 20-Jun-1837): Shadal
+  did his first work "בשבעה ימים", and now "העתק אחר מס' מגדל עוז מצאתי ביד הרופא דא לא וולטא ממנטובה, ואני משיב יד
+  עליו להגיהו". This agrees with Ginzburg's note 13 ("לפני שד"ל היו שני כתבי־יד").
+- **The Königsberg 1860 scan** (HebrewBooks 44071; the owner downloaded the PDF; stored as
+  `D:\Claude\judaica\openseforim-scans\scans\ramhal-migdal-oz\koenigsberg-1860-hebrewbooks-44071.pdf`, 119
+  PDF pages). Seen: title page; Letteris's life of Luzzatto from PDF p. 2; the list of speakers (PDF p. 15); the
+  prologue (PDF p. 16 = printed p. 1); Act 1 scene 1 from printed p. 2. It has the Delitzsch text: the prologue ends
+  "נְוַת צִדְקֶךָ" (the reading that Ginzburg's note 6 gives for "הוצאת דליטש"). The list of speakers has only "בן המלך
+  ענמים" (no "אגמים"), groups Bukki, Uzzi and Assir as "שלשת חכמי המלך" and Shimei, Ezbon and Shuni as "שלשת רעי
+  שלום", and ends with "חבר שרים" (without points). The notes are numbered from 1 at the foot of the page.
+
+**Leads from GPT, not opened here:**
+
+- **Vienna, Cod. Hebr. 103** (Goldenthal's 1851 catalogue of the Hofbibliothek, no. 103): a copy of *Migdal Oz*
+  (to fol. 68v) with notes in Shadal's hand, and *La-Yesharim Tehillah* copied from print. A candidate for the copy
+  of I. Cohen above. The Frankfurt page of the catalogue has a bot check: owner to open.
+- **Translated excerpts.** A. B. Rhine, "The Secular Hebrew Poetry of Italy", *JQR* n.s. 2 (1911), 25–53, at 34–35
+  (free English verse; [JSTOR](https://www.jstor.org/stable/1451090): bot check here). A French selection by André
+  Neher in R. Neher-Bernheim, *Histoire juive, faits et documents*, vol. 1 (Paris 1971), 185–188 (from Neher's
+  bibliography; the page range is doubtful). No complete translation.
+- **Scholarship.** S. J. Sierra, "The Literary Influence of G. B. Guarini's *Pastor Fido* on M. H. Luzzatto's
+  *Migdal Oz*", *JQR* n.s. 50 (1960), 241–255, 319–337. Y. David in *Ha-Sifrut* 1 (1969), 569–576. N. Tamir-Ghez in
+  *Ha-Sifrut* 30–31 (1981), 95–100. A. J. Band, *AJS Review* 13 (1988). Lachower on Mapu's *Ahavat Zion* and
+  *Migdal Oz*. A. S. Isaacs (1878), appendix "Luzzatto and Guarini" (Fleischer's review of 1839).
+- **A wedding broadside** for the same couple, Mantua, about 1727–1729 (Kedem auction listing).
+- **The 1927 edition:** Google Books id `6kJBAQAAIAAJ` is a record without pages. HathiTrust shows the 1927 volumes
+  as "search only" outside the United States (seen by the owner, 11-Dec-2026). No scan that opens here is known.
+- **Schirmann 1934:** GPT's evidence is the Project Ben-Yehuda transcription itself, not the printed book. Still
+  not verified.
+- **JTS manuscript:** no shelfmark found by GPT either.

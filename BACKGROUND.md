@@ -31,17 +31,21 @@ The play is a wedding gift. The dedication calls it "a poem made of a parable", 
 "the young Moses Ḥayyim" to Israel Benjamin Bassan "on the day of his wedding". The groom (1701–1790) was the son of
 Isaiah Bassan, the rabbi who taught Luzzatto and who later defended him. The bride, the dedication says, was Tovah,
 the daughter of Rabbi Menaḥem Cracovia. Luzzatto writes that a voice woke him on the wedding day and told him to
-remember "the kindnesses of your teacher, his father". Ginzburg gives Padua, 1727, as the place and year; the date
-of the wedding itself is not known to us.
+remember "the kindnesses of your teacher, his father". Ginzburg gives Padua, 1727, as the place and year. The date
+of the wedding itself is not known. Fischel Lachower set the limits: the dedication speaks of the bride's father as
+dead, and he died in the Hebrew year 5486 (1725/26); and in a letter of January 1730 Luzzatto is glad about the circumcision of the groom's
+son. So the play was written between 1726 and 1729.
 
 Luzzatto names his source in the dedication: "In the holy Midrash" the Torah, and the one who desires it, are
 likened to a maiden, a king's daughter, hidden from all eyes in a sealed tower of strength, who shows herself to her
-one lover only. "This I have taken today," he writes, "to build my parable upon it." Such a parable is in the
-Zohar, in the section "The Old Man" of the portion Mishpatim: the Torah is like a beautiful beloved hidden
-in her palace, who opens a small window and shows her face for a moment to the one lover who walks past her gate
-each day. Luzzatto turns the palace into a tower, and then turns the parable to the wedding: the groom is a scholar
+one lover only. "This I have taken today," he writes, "to build my parable upon it." The parable is not in the
+Midrash. Lachower showed that it is in the Zohar, in the section "The Old Man" of the portion Mishpatim (II, 99a),
+and that Luzzatto and his circle called the Zohar "the holy Midrash". There the Torah is like a beautiful beloved
+hidden in her palace, who opens a small window and shows her face for a moment to the one lover who walks past her
+gate each day. Luzzatto turns the palace into a tower, and then turns the parable to the wedding: the groom is a scholar
 and the son of a scholar, he has "opened the tower of understanding", and his reward is "this daughter of sages".
-Some critics read the whole play as a kabbalistic allegory.
+Lachower, and other critics, read the whole play as a kabbalistic allegory: its hero is the man of the hidden
+Torah.
 
 ## 3. The form
 
@@ -133,7 +137,11 @@ finds the gate open. He runs to the king and says that he found it, and the king
 scholar of Hebrew, and the Hebrew poet Meir Letteris. Its title page says that it is printed "now for the first
 time", "from a precious manuscript", with notes "by wise men": these are the notes of Samuel David Luzzatto
 (Shadal), with additions by Letteris. Some copies also have a long Latin introduction by Delitzsch on the history of
-later Hebrew poetry. Reprints followed at Lemberg (1854, 1862), Königsberg (1860) and Warsaw (1863, 1885).
+later Hebrew poetry. Shadal's letters to Letteris of 1837 tell how the text came to them. A bookseller had brought
+Shadal a manuscript of the play two years before; he corrected the errors of the copyist, added the vowel points and
+wrote about eighty notes, and the bookseller then sold it to a dealer in Pressburg or Pest. Shadal asked Letteris to
+find it and print it. Later in 1837 he found a second copy, in the hands of a physician of Mantua, and corrected
+the text again. Reprints followed at Lemberg (1854, 1862), Königsberg (1860) and Warsaw (1863, 1885).
 
 **The edition of 1927.** Simon Ginzburg (1890–1944), who also found and first printed *Ma'aseh Shimshon*, edited
 Luzzatto's three plays for the Dvir publishing house of Tel Aviv. Dvir printed them in 1927 in two forms: together
@@ -152,7 +160,7 @@ anthology of Hebrew poetry in Italy (Berlin: Schocken, 1934). This reader's
 text is not yet compared with a scan of the 1927 edition.
 
 **Later editions.** Jerusalem: Mosad ha-Rav Kook, 1949, with an afterword by Israel Zemorah; and a critical edition
-with introduction and commentary by Jonah David (Jerusalem: Mosad Bialik, 1972). We found no translation of the play
+with introduction and commentary by Jonah David (Jerusalem: Mosad Bialik, 1972). We found no complete translation of the play
 into any language.
 
 ## 6. How to read this edition
@@ -171,6 +179,11 @@ into any language.
 
 - S. Ginzburg, *The Life and Works of Moses Hayyim Luzzatto, Founder of Modern Hebrew Literature* (Philadelphia:
   Jewish Publication Society, 1931), [archive.org](https://archive.org/details/IA41547306_0036).
+- F. Lachower, "Be-Sha'ar ha-Migdal" and "Meshal ha-Migdal" (Hebrew), on the Zohar source and the date: Project
+  Ben-Yehuda [52650](https://benyehuda.org/read/52650), [53293](https://benyehuda.org/read/53293).
+- S. D. Luzzatto, letters to M. Letteris (Hebrew), 1837: Project Ben-Yehuda [57091](https://benyehuda.org/read/57091).
+- S. J. Sierra, "The Literary Influence of G. B. Guarini's *Pastor Fido* on M. H. Luzzatto's *Migdal Oz*", *Jewish
+  Quarterly Review* 50 (1960), pp. 241–255, 319–337.
 - I. Abrahams, "Guarini and Luzzatto", in *By-paths in Hebraic Bookland* (Philadelphia: Jewish Publication Society,
   1920), pp. 122–128, [Project Gutenberg](https://www.gutenberg.org/ebooks/70401).
 - R. Gottheil and M. Seligsohn, "Drama, Hebrew", *Jewish Encyclopedia* (1903),
