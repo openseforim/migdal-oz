@@ -1,6 +1,18 @@
 {
- "1": {"he": "מֵחֵץ חֲנִיתוֹ עוֹר וּבָשָׂר יִכֶל", "note": "The typed text points meḥets, \"with the shaft (or arrow) of his spear\" (as the ketiv of 1 Sam 17:7). The editors' note 81 prefers maḥats, \"with the blow of his spear\", the reading of the MS and the printed editions, with yikhel as a transitive qal, \"consumes\". The translation follows the note; the sense of the line is the same with either reading."},
- "2": {"he": "כִּי יִמְשְׁלוּ הֵם בּוֹ וְלוֹ הוּא בָמוֹ", "note": "Velo hu vamo is read as ve-lo (\"and not\"), spelled לו as in the ketiv of 1 Sam 2:16 and 20:2: \"when they rule over him, and not he over them\". This agrees with note 94 (\"instead of ruling over it\"). If לו is \"to him\": \"and he is theirs\" (literally \"and to him, he among them\"), which gives no clear sense."},
- "3": {"he": "זוֹנָה נְצוּרַת לֵב, עֲדָה סוֹרָרֶת", "note": "Read as the name Adah, whom Eri addresses (she is \"you\" in the lines around it, and she is named again in line 122). The word ʿedah is also \"congregation\": \"a rebellious congregation\" is a possible second sense, but the address to one woman makes the name the plain reading. The phrase takes Prov 7:10–11 (the harlot, \"wily of heart ... rebellious\")."},
- "4": {"he": "בִּלְבוּשׁ מְעִילִי, תֹּקֶף", "note": "The typed text has bi-levush, \"in the garment of my robe\" (the MS): the sorcerer's power is in his robe. The editors (note 100) prefer Delitzsch's ki-levush, \"like the garment of my robe\": \"I will wrap myself in might as in a robe\" (Shadal, from Isa 59:17). The translation follows the typed text."}
+ "1": {
+  "he": "מֵחֵץ חֲנִיתוֹ עוֹר וּבָשָׂר יִכֶל",
+  "note": "The typed text points meḥets, \"with the shaft (or arrow) of his spear\" (as the ketiv of 1 Sam 17:7). The editors' note 81 prefers maḥats, \"with the blow of his spear\", the reading of the MS and the printed editions, with yikhel as a transitive qal, \"consumes\". The translation follows the note; the sense of the line is the same with either reading. Königsberg 1860 print (the text of the first edition): it has מַחַץ ... יֶכֶל."
+ },
+ "2": {
+  "he": "כִּי יִמְשְׁלוּ הֵם בּוֹ וְלוֹ הוּא בָמוֹ",
+  "note": "Velo hu vamo is read as ve-lo (\"and not\"), spelled לו as in the ketiv of 1 Sam 2:16 and 20:2: \"when they rule over him, and not he over them\". This agrees with note 94 (\"instead of ruling over it\"). If לו is \"to him\": \"and he is theirs\" (literally \"and to him, he among them\"), which gives no clear sense."
+ },
+ "3": {
+  "he": "זוֹנָה נְצוּרַת לֵב, עֲדָה סוֹרָרֶת",
+  "note": "Read as the name Adah, whom Eri addresses (she is \"you\" in the lines around it, and she is named again in line 122). The word ʿedah is also \"congregation\": \"a rebellious congregation\" is a possible second sense, but the address to one woman makes the name the plain reading. The phrase takes Prov 7:10–11 (the harlot, \"wily of heart ... rebellious\")."
+ },
+ "4": {
+  "he": "בִּלְבוּשׁ מְעִילִי, תֹּקֶף",
+  "note": "The typed text has bi-levush, \"in the garment of my robe\" (the MS): the sorcerer's power is in his robe. The editors (note 100) prefer Delitzsch's ki-levush, \"like the garment of my robe\": \"I will wrap myself in might as in a robe\" (Shadal, from Isa 59:17). The translation follows the typed text. Königsberg 1860 print (the text of the first edition): it has כִּלְבוּשׁ, the reading that the note of the edition gives for ed. Delitzsch."
+ }
 }

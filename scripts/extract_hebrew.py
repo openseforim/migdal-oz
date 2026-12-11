@@ -42,6 +42,13 @@ CALL_FIXES = [
     (".265 -", ". -"),        # at "רחמים וחסד"
 ]
 
+# Speaker headings that the typed text lacks (Act 2, scene 3). The Königsberg 1860 print (pp. 34-35) has them.
+# (first words of the line, without vowel points; heading to put before it)
+HEADING_FIXES = [
+    ("ראי נשבעת", "עדה:"),
+    ("לו נודעה כזאת", "שלומית:"),
+]
+
 
 def clean(line):
     calls = [int(m.group(1)) for m in CALL.finditer(line)]
@@ -57,6 +64,11 @@ def raw_lines():
             sys.exit(f"call fix not found once: {wrong}")
         text = text.replace(wrong, right)
     raw = text.split("\n")
+    for start, heading in HEADING_FIXES:
+        hits = [i for i, l in enumerate(raw) if NIQ.sub("", l).strip().startswith(start)]
+        if len(hits) != 1:
+            sys.exit(f"heading fix not found once: {start}")
+        raw.insert(hits[0], heading)
     end = next(i for i, l in enumerate(raw) if "↩" in l)
     return [l.strip() for l in raw[:end]]
 

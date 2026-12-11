@@ -41,6 +41,7 @@ PAGES = {}
 # Typing faults of the Project Ben-Yehuda text (wrong, right). Each must be found once.
 FIXES = [
     ('"הר:"', '"הד:"'),   # Act 4, scene 4: the echo (hed), as notes 268 and 270 of the edition say
+    ('"שם:"', '"רם:"'),   # Act 4, scene 5: Ram, as the Königsberg 1860 print has (p. 88)
 ]
 
 ABOUT = """Moses Ḥayyim Luzzatto (Ramḥal; Padua 1707 – Acre 1746), the author of <i>Mesillat Yesharim</i>, wrote

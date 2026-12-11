@@ -46,9 +46,16 @@ The build needs `..\openseforim-site\tools\` (the shared library `oslib.py` and 
    explains. The five calls that were taken out may stand for notes that are missing from the typed text. Some
    cross-references between the notes do not agree with their numbers (notes 81, 116, 117, 143, 160, 165, 212,
    216, 245, 247), and notes 225 and 291 are damaged; they are translated as they stand.
-4. **Speaker headings.** `הר:` (Act 4, scene 4) is corrected to `הד:` (the echo; notes 268 and 270 say so).
-   `שם:` (Act 4, scene 5) is translated "Ram:" with a ⚠ note; the Hebrew is not changed. Act 2, scene 3 has two
-   places where a heading is missing or one row too low (⚠ notes of part 7).
+4. **Speaker headings and the 1860 scan.** The doubtful places of the typed text were compared with the
+   Königsberg 1860 print on 11-Dec-2026 (`SCAN-CHECK-1860.md`: 34 places, the speaker headings, the doubled note
+   calls, and a test of 9 readings that the notes quote from ed. Delitzsch, of which 8 agree). From the scan:
+   `שם:` (Act 4, scene 5) is `רם:`; Act 2, scene 3 got the two headings that the typed text lacks (`עדה:` before
+   "ראי נשבעת", `שלומית:` before "לו נודעה"); `כבד` there is `כבר`. `הר:` (Act 4, scene 4) is `הד:` from notes
+   268 and 270; the 1860 print has no heading at that speech. The ⚠ notes that waited for a print now say what
+   the 1860 print has. The 1860 print is the Delitzsch text, not Ginzburg's: where it differs in a reading, the
+   Hebrew is not changed. Two footnotes of Letteris in the 1860 print are not among the 311 notes (p. 75 at
+   "ילידי עיש", Job 38:32; p. 76 at "ירחם עני", Lam 4:14). At the doubled calls 39, 159, 204 and 211 the 1860
+   print has no note. Note 159 says that ed. Delitzsch has אָתָּה; the 1860 print has עָתָּה.
 5. **Names.** The reader uses Shalom, Shelomit, Zifah, Ayah, Adah, Eri, Ram (not the forms of the English Bible:
    Shelomith, Ziphah, Aiah). The owner can change this in one place before the other parts are translated.
 6. **End of the typed text.** After the author's closing lines the typed text has the heading of the notes and two

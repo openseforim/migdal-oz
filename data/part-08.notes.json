@@ -1,5 +1,14 @@
 {
- "1": {"he": "אִנָּקְמָה מִמֵּך קְלוֹנִי טֶרֶם", "note": "Read with the next line: \"I will take vengeance for my disgrace before I do the desire of my heart with your shame\" (terem, \"before\", at the end of the line). Another reading: \"I will first take vengeance on you for my disgrace\" (terem as \"first\"). Note 165 of the edition only says \"see note 144\", and note 144 corrects a pointing in Delitzsch's edition; perhaps note 165 belongs to the pointing of tamuti in the line before (the typed text has the faulty תָּמוִּתי, see the fixes file). Not compared with the print."},
- "2": {"he": "בַּבּוֹגְדִים שָׂרָתִי", "note": "Sarati is read as in Lam 1:1 (sarati ba-medinot, \"a princess among the provinces\"), with the old ending -i: \"a princess among the traitors\", a bitter turn of the lament. Another reading: \"my princess\" (with the suffix of the first person), said in mockery."},
- "3": {"he": "אֶפְחַד וּמַר אֶזְעַק", "note": "The word efḥad, \"I am afraid\", is Letteris's correction (note 168). The manuscript has akhḥed (\"I deny\" or \"I hide\"), which gives no good sense here. Shadal proposed etsraḥ u-mar etsʿak, \"I shriek and cry out bitterly\". The translation follows the typed text, efḥad."}
+ "1": {
+  "he": "אִנָּקְמָה מִמֵּך קְלוֹנִי טֶרֶם",
+  "note": "Read with the next line: \"I will take vengeance for my disgrace before I do the desire of my heart with your shame\" (terem, \"before\", at the end of the line). Another reading: \"I will first take vengeance on you for my disgrace\" (terem as \"first\"). Note 165 of the edition only says \"see note 144\", and note 144 corrects a pointing in Delitzsch's edition; perhaps note 165 belongs to the pointing of tamuti in the line before (the typed text has the faulty תָּמוִּתי, see the fixes file). Not compared with the print. Königsberg 1860 print (the text of the first edition): it has the same words, with a comma before טרם."
+ },
+ "2": {
+  "he": "בַּבּוֹגְדִים שָׂרָתִי",
+  "note": "Sarati is read as in Lam 1:1 (sarati ba-medinot, \"a princess among the provinces\"), with the old ending -i: \"a princess among the traitors\", a bitter turn of the lament. Another reading: \"my princess\" (with the suffix of the first person), said in mockery."
+ },
+ "3": {
+  "he": "אֶפְחַד וּמַר אֶזְעַק",
+  "note": "The word efḥad, \"I am afraid\", is Letteris's correction (note 168). The manuscript has akhḥed (\"I deny\" or \"I hide\"), which gives no good sense here. Shadal proposed etsraḥ u-mar etsʿak, \"I shriek and cry out bitterly\". The translation follows the typed text, efḥad. Königsberg 1860 print (the text of the first edition): it has אֶפְחַד וּמַר אֶצְעַק."
+ }
 }

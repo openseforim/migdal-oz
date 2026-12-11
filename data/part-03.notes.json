@@ -1,4 +1,10 @@
 {
- "1": {"he": "שָׁלוֹ יֶהִי צֵאָ", "note": "The typed text is incomplete: shalo yehi tse'a. The next line, \"af bo'akha shalom\" (\"and your coming in, peace\"), shows that the sense is \"shalom yehi tsetekha\", \"may your going out be peace\" (compare Ps 121:8, \"your going out and your coming in\"). The translation follows that sense. The letters lost at the end of two words may be a fault of the typing or of the print; to compare with the print. Not recorded as a fix because the right form is not certain (shalom or shalev, tsetekha or tse'tekha)."},
- "2": {"he": "עַל לֵב שְׁלוֹמִית הַךְ בְּשֶׁצֶף קֶצֶף, / דָּחֹה וְהַפִּיל", "note": "Hakh, daḥoh and hapil are infinitives (note 74 of the edition), with no subject named. The translation keeps the infinitives. The striker is most likely Zifah, who goes up first in the dream (it is the youth who then rescues her); this agrees with the plot, in which Zifah's accusation brings Shelomit to the fire. Another reading: the youth is the subject (\"he struck at Shelomit's heart\"); this is less likely, because the same youth then runs to rescue her."}
+ "1": {
+  "he": "שָׁלוֹ יֶהִי צֵאָ",
+  "note": "The typed text is incomplete: shalo yehi tse'a. The next line, \"af bo'akha shalom\" (\"and your coming in, peace\"), shows that the sense is \"shalom yehi tsetekha\", \"may your going out be peace\" (compare Ps 121:8, \"your going out and your coming in\"). The translation follows that sense. The letters lost at the end of two words may be a fault of the typing or of the print; to compare with the print. Not recorded as a fix because the right form is not certain (shalom or shalev, tsetekha or tse'tekha). Königsberg 1860 print (the text of the first edition): it has the full words, שָׁלוֹם יְהִי צֵאתְךָ."
+ },
+ "2": {
+  "he": "עַל לֵב שְׁלוֹמִית הַךְ בְּשֶׁצֶף קֶצֶף, / דָּחֹה וְהַפִּיל",
+  "note": "Hakh, daḥoh and hapil are infinitives (note 74 of the edition), with no subject named. The translation keeps the infinitives. The striker is most likely Zifah, who goes up first in the dream (it is the youth who then rescues her); this agrees with the plot, in which Zifah's accusation brings Shelomit to the fire. Another reading: the youth is the subject (\"he struck at Shelomit's heart\"); this is less likely, because the same youth then runs to rescue her."
+ }
 }

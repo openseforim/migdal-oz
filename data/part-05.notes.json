@@ -1,6 +1,18 @@
 {
- "1": {"he": "בְּהָמֵר פֶּגַע", "note": "Read hamer as an infinitive of the hif'il of marar, \"to make bitter\": \"when mishap turns bitter\" (pega', \"mishap\", as in Eccl 9:11). Another reading: from the root mur, \"to change\" (cf. be-hamir, Ps 46:3): \"when mishap changes (the times)\", that is, when fortune turns."},
- "2": {"he": "יִבָּחֲנוּ רֵעִים וְיִתְנַכָּרוּ", "note": "Yitnakkeru is read as \"they become strangers\": in a bad day false friends turn away, as the true friend of the next lines does not. Another reading: \"they become known (for what they are)\", from hakkir, \"to recognize\"; the sense of the maxim is then that friends are tested and made known."},
- "3": {"he": "מֶה לַעֲשׂוֹת לָמוּד בְּפִרְחֵי נֹעַר / מֵאָז בְּקַשְׁתּוֹ חֵשֶׁק", "note": "The subject, ḥeshek (\"desire\"), comes at the end. Following note 111 of the edition: \"what desire is accustomed to do, in its quest, among the blossoms of youth\". Bakashato can also be read \"since it (desire) first sought him\", that is, since desire came upon the youth."},
- "4": {"he": "כֵּן לָךְ", "note": "Note 113 of the edition says that the word should read בֶּן in place of הֵן. The typed text already has כֵּן (\"so\"), which gives the right sense; the בֶּן of the note is most likely a typing fault for כֵּן, and the typed line already has the correction of the note. The translation follows כֵּן."}
+ "1": {
+  "he": "בְּהָמֵר פֶּגַע",
+  "note": "Read hamer as an infinitive of the hif'il of marar, \"to make bitter\": \"when mishap turns bitter\" (pega', \"mishap\", as in Eccl 9:11). Another reading: from the root mur, \"to change\" (cf. be-hamir, Ps 46:3): \"when mishap changes (the times)\", that is, when fortune turns."
+ },
+ "2": {
+  "he": "יִבָּחֲנוּ רֵעִים וְיִתְנַכָּרוּ",
+  "note": "Yitnakkeru is read as \"they become strangers\": in a bad day false friends turn away, as the true friend of the next lines does not. Another reading: \"they become known (for what they are)\", from hakkir, \"to recognize\"; the sense of the maxim is then that friends are tested and made known."
+ },
+ "3": {
+  "he": "מֶה לַעֲשׂוֹת לָמוּד בְּפִרְחֵי נֹעַר / מֵאָז בְּקַשְׁתּוֹ חֵשֶׁק",
+  "note": "The subject, ḥeshek (\"desire\"), comes at the end. Following note 111 of the edition: \"what desire is accustomed to do, in its quest, among the blossoms of youth\". Bakashato can also be read \"since it (desire) first sought him\", that is, since desire came upon the youth."
+ },
+ "4": {
+  "he": "כֵּן לָךְ",
+  "note": "Note 113 of the edition says that the word should read בֶּן in place of הֵן. The typed text already has כֵּן (\"so\"), which gives the right sense; the בֶּן of the note is most likely a typing fault for כֵּן, and the typed line already has the correction of the note. The translation follows כֵּן. Königsberg 1860 print (the text of the first edition): it has הֵן לָךְ."
+ }
 }

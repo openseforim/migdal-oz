@@ -1,6 +1,18 @@
 {
- "1": {"he": "אוֹהֵב שְׁלוֹם רֵעוֹ", "note": "A play on the speaker's name: \"who loves the peace (shelom) of his friend\" is also \"who loves Shalom, his friend\". The translation keeps the plain sense \"peace\"."},
- "2": {"he": "וּמָסַךְ בֶּכִי, / אִם יוֹם לְפִי יָבֹא, וְאֶטְעַם, יָיִן", "note": "Read after Ps 102:10 (\"I mingle my drink with weeping\"): weeping is mixed into the wine, if ever a day comes when wine reaches my mouth and I taste it. Another reading: \"and wine, if one day it comes to my mouth and I taste it, is mingled weeping\" (yayin as the subject). The sense is the same."},
- "3": {"he": "מְצוּקֵי אֶרֶץ / עַל־פָּעֳלָם יִשְׁפֹּט", "note": "Metsukei erets is \"the pillars of the earth\" (1 Sam 2:8). Read as the object: God judges the mighty of the earth according to their deeds. Another reading: \"(God, who set) the pillars of the earth, judges (men) for their deeds\"."},
- "4": {"he": "וְעַד בַּשַּׁחַק", "note": "Read as ed, \"witness\": \"the witness in the sky\" (Ps 89:38; compare Job 16:19, \"my witness is in heaven\"), that is, God. Another reading: ad, \"and as far as the sky He counts my steps\"."}
+ "1": {
+  "he": "אוֹהֵב שְׁלוֹם רֵעוֹ",
+  "note": "A play on the speaker's name: \"who loves the peace (shelom) of his friend\" is also \"who loves Shalom, his friend\". The translation keeps the plain sense \"peace\". Königsberg 1860 print (the text of the first edition): it has the same words."
+ },
+ "2": {
+  "he": "וּמָסַךְ בֶּכִי, / אִם יוֹם לְפִי יָבֹא, וְאֶטְעַם, יָיִן",
+  "note": "Read after Ps 102:10 (\"I mingle my drink with weeping\"): weeping is mixed into the wine, if ever a day comes when wine reaches my mouth and I taste it. Another reading: \"and wine, if one day it comes to my mouth and I taste it, is mingled weeping\" (yayin as the subject). The sense is the same."
+ },
+ "3": {
+  "he": "מְצוּקֵי אֶרֶץ / עַל־פָּעֳלָם יִשְׁפֹּט",
+  "note": "Metsukei erets is \"the pillars of the earth\" (1 Sam 2:8). Read as the object: God judges the mighty of the earth according to their deeds. Another reading: \"(God, who set) the pillars of the earth, judges (men) for their deeds\"."
+ },
+ "4": {
+  "he": "וְעַד בַּשַּׁחַק",
+  "note": "Read as ed, \"witness\": \"the witness in the sky\" (Ps 89:38; compare Job 16:19, \"my witness is in heaven\"), that is, God. Another reading: ad, \"and as far as the sky He counts my steps\"."
+ }
 }

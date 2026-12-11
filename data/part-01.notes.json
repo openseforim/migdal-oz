@@ -1,10 +1,34 @@
 {
- "1": {"he": "שיר ממשל", "note": "Read here as shir mi-mashal, \"a poem (made) of a parable\". The words have no vowel points; the sense \"a poem in the form of a parable\" is the same. Not compared with a printed edition."},
- "2": {"he": "תורָה אמת דברה", "note": "Read as a heading of the rule that follows: \"a teaching (torah) that speaks truth\". The typed text points only the resh. Another reading: \"The Torah has spoken truth\", as an opening for the proof from the parables of Scripture that follow."},
- "3": {"he": "יום טובה היום הזה", "note": "\"A day of good (tovah)\": a play on the name of the bride, Tovah, who is named in the next sentence."},
- "4": {"he": "במדרש הקדוש קדוש מדבר", "note": "The parable is that of the Zohar, in the section Mishpatim (the discourse of the Old Man): the Torah is like a beautiful beloved, hidden in her palace, who has one lover whom no one knows; she opens a small opening for him alone (found in the Zohar text of Sefaria, Mishpatim 3:86). Luzzatto calls the Zohar \"the holy Midrash\"; \"a holy one\" is its speaker."},
- "5": {"he": "אשר כח אלה הגידוהו", "note": "The typed text has כח (\"the force of these\"). Read as כל, \"all these things\"; the letters ל and ח are a likely typing or printing fault. To compare with the print. If כח is right: \"which told him the import of these things\"."},
- "6": {"he": "בן מלך אגמים ענמים", "note": "Two names stand side by side. The story of the parable above has only \"the king of Anamim\" (a people in Gen 10:13). Agamim may be a second reading of the same name that came into the text; it is kept as it stands. The Königsberg 1860 print of the first edition's text has only \"son of the king of Anamim\"."},
- "7": {"he": "חֶבֶר שָׁרִים", "note": "The typed text points the word sharim, \"singers\". It is read as sarim, \"princes\": the play has a separate heading \"singers\" (meshorerim), and the last scene lists both. To compare with the print."},
- "8": {"he": "עוֹטֶה לְבוּשׁ בַּדִּים", "note": "Baddim is \"linen\" (the man clothed in linen, Dan 12:6), and also \"inventions, idle talk\" (Job 11:3; Isa 16:6). Both senses are meant: the Parable wears a garment of fiction, and the truth under it is not hidden. The introduction says of the fables that the Sages \"invented\" (badu) them from their heart."}
+ "1": {
+  "he": "שיר ממשל",
+  "note": "Read here as shir mi-mashal, \"a poem (made) of a parable\". The words have no vowel points; the sense \"a poem in the form of a parable\" is the same. Not compared with a printed edition. Königsberg 1860 print (the text of the first edition): it does not have this heading."
+ },
+ "2": {
+  "he": "תורָה אמת דברה",
+  "note": "Read as a heading of the rule that follows: \"a teaching (torah) that speaks truth\". The typed text points only the resh. Another reading: \"The Torah has spoken truth\", as an opening for the proof from the parables of Scripture that follow. Königsberg 1860 print (the text of the first edition): it has דרכה (\"its way\") where the typed text has דברה; its first word is not clear (הורה or תורה)."
+ },
+ "3": {
+  "he": "יום טובה היום הזה",
+  "note": "\"A day of good (tovah)\": a play on the name of the bride, Tovah, who is named in the next sentence."
+ },
+ "4": {
+  "he": "במדרש הקדוש קדוש מדבר",
+  "note": "The parable is that of the Zohar, in the section Mishpatim (the discourse of the Old Man): the Torah is like a beautiful beloved, hidden in her palace, who has one lover whom no one knows; she opens a small opening for him alone (found in the Zohar text of Sefaria, Mishpatim 3:86). Luzzatto calls the Zohar \"the holy Midrash\"; \"a holy one\" is its speaker. Königsberg 1860 print (the text of the first edition): it has the same words."
+ },
+ "5": {
+  "he": "אשר כח אלה הגידוהו",
+  "note": "The typed text has כח (\"the force of these\"). Read as כל, \"all these things\"; the letters ל and ח are a likely typing or printing fault. To compare with the print. If כח is right: \"which told him the import of these things\". Königsberg 1860 print (the text of the first edition): it has כל."
+ },
+ "6": {
+  "he": "בן מלך אגמים ענמים",
+  "note": "Two names stand side by side. The story of the parable above has only \"the king of Anamim\" (a people in Gen 10:13). Agamim may be a second reading of the same name that came into the text; it is kept as it stands. The Königsberg 1860 print of the first edition's text has only \"son of the king of Anamim\"."
+ },
+ "7": {
+  "he": "חֶבֶר שָׁרִים",
+  "note": "The typed text points the word sharim, \"singers\". It is read as sarim, \"princes\": the play has a separate heading \"singers\" (meshorerim), and the last scene lists both. To compare with the print. Königsberg 1860 print (the text of the first edition): it has the two words without vowel points, so it does not decide."
+ },
+ "8": {
+  "he": "עוֹטֶה לְבוּשׁ בַּדִּים",
+  "note": "Baddim is \"linen\" (the man clothed in linen, Dan 12:6), and also \"inventions, idle talk\" (Job 11:3; Isa 16:6). Both senses are meant: the Parable wears a garment of fiction, and the truth under it is not hidden. The introduction says of the fables that the Sages \"invented\" (badu) them from their heart."
+ }
 }
