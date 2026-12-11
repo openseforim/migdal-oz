@@ -48,20 +48,22 @@ ABOUT = """Moses Ḥayyim Luzzatto (Ramḥal; Padua 1707 – Acre 1746), the aut
 twenty, as a wedding gift for Israel Benjamin Bassan, the son of his teacher Isaiah Bassan. It is a play in four
 acts, in unrhymed Hebrew verse on the Italian pastoral model. Its story is a parable taken from the Midrash and the
 Zohar: a king's daughter is promised to the man who finds the gate of a closed tower. Shalom finds it and tells no
-one; Zifah finds it open and claims the prize. Luzzatto says in his introduction that the tower is the Torah and the
-one who enters it is the scholar. The play stayed in manuscript until 1837."""
+one; Zifah finds it open and claims the prize. Luzzatto says in his dedication that the parable likens the Torah, and
+the one who desires it, to a king's daughter hidden in a tower, who shows herself to her one lover. The play stayed in
+manuscript until 1837."""
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
 <ul>
 <li><b>Typed text:</b> <a href="https://benyehuda.org/read/8443">Project Ben-Yehuda, work 8443</a> (public domain),
-with vowel points and 311 notes. Its page names as its source an edition of Berlin: Schocken, 1934. The text is not
-yet compared with a scan of a printed edition.</li>
+with vowel points and 311 notes. By their content, the notes are those of the edition of S. Ginzburg (Tel Aviv: Dvir,
+1927). The Project Ben-Yehuda page names as its source Ḥ. Schirmann's anthology of Hebrew poetry in Italy (Berlin:
+Schocken, 1934). The text is not yet compared with a scan of the 1927 edition.</li>
 <li><b>The notes of the edition</b> are given after the text in Hebrew and English, with their numbers. A small
 number in the text is the call of such a note. The last note of the edition explains their marks: a note that ends
 with "MS" (כ"י) is a correction from the manuscript or a note written in that manuscript (in the library of the
 Jewish Theological Seminary, New York); "Shadal" and "ed. Delitzsch" mark the notes of S. D. Luzzatto, with additions
 by M. Letteris, from the end of the first edition (ed. F. Delitzsch, Leipzig 1837); the other notes are the
-editor's.</li>
+editor's (Ginzburg). An addition in brackets signed "The editors" (המערכת) is by the editorial board of Dvir.</li>
 </ul>
 
 <h2>Method</h2>
@@ -84,7 +86,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
         "start": "part-01.html", "start_label": "The dedication",
         "summary": "Ramḥal's allegorical wedding play of the closed tower and the king's daughter: Hebrew verse with "
                    "an English translation line by line.",
-        "base_edition": {"label": "Text from Project Ben-Yehuda (after Berlin: Schocken, 1934)",
+        "base_edition": {"label": "Text from Project Ben-Yehuda (ed. S. Ginzburg, Tel Aviv: Dvir, 1927)",
                          "scan_url": "https://benyehuda.org/read/8443"},
         "method": "Line-aligned Hebrew and English, with the notes of the edition.",
         "cite": "Moses Ḥayyim Luzzatto, *Migdal Oz*, Hebrew text with English translation, ed. Ezra Brand. "

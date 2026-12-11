@@ -31,12 +31,16 @@ The build needs `..\openseforim-site\tools\` (the shared library `oslib.py` and 
 
 ## Open points
 
-1. **The printed edition.** Who edited the edition that Project Ben-Yehuda typed (Berlin: Schocken, 1934), and
-   whether the editor's own notes are in the public domain. The text and the notes of the manuscript, of Shadal and
-   of Letteris are in the public domain.
-2. **No scan compared yet.** Candidates: Leipzig 1837 (HathiTrust 000982530, 012479154); HebrewBooks 44071
-   (edition not checked). Until then: no page numbers, no scan view, and typing faults are corrected only when
-   they are certain from the Hebrew itself.
+1. **The printed edition.** By their content the 311 notes are those of S. Ginzburg's edition (Tel Aviv: Dvir,
+   1927; "המסדר" = Ginzburg, d. 1944; "המערכת" = the Dvir editorial board). See `RESEARCH.md` §1. Not yet
+   confirmed from a scan. Project Ben-Yehuda names Schirmann's anthology (Berlin: Schocken, 1934) as its source;
+   the contents of that anthology were not seen.
+2. **No scan compared yet.** First choice: the Dvir 1927 volume, HathiTrust `uc1.$b387192` (full view in the US
+   only; the page viewer refuses an automated browser, so the owner downloads it). Leipzig 1837: HathiTrust
+   `uc1.a0001232776`, `nyp.33433020371807` (with Delitzsch's Latin prolegomena). HebrewBooks 44071 is Königsberg
+   1860; 44072 is Lemberg 1862. Scans go to `D:\Claude\judaica\openseforim-scans\scans\ramhal-migdal-oz\`.
+   Until then: no page numbers, no scan view, and typing faults are corrected only when they are certain from
+   the Hebrew itself.
 3. **Note calls.** In the typed text five note numbers were called two times (39, 159, 204, 211, 265), and some
    calls had left-over brackets. `CALL_FIXES` in `extract_hebrew.py` keeps each call at the line that its note
    explains. The five calls that were taken out may stand for notes that are missing from the typed text. Some
@@ -51,4 +55,5 @@ The build needs `..\openseforim-site\tools\` (the shared library `oslib.py` and 
    broken pieces of notes; the reader keeps the heading (with the call of note 311) and leaves out the two pieces.
 7. **Typing faults.** 43 faults that are certain from the Hebrew itself are corrected (`data\part-NN.fixes.json`);
    the translators' reports name more doubtful points, which are ⚠ notes.
-8. The introduction (`BACKGROUND.md`), the blog post and the Zenodo record are not started.
+8. `RESEARCH.md` (source survey) and `BACKGROUND.md` (the reader's background page) were written 11-Dec-2026;
+   `GPT-SEARCH-PROMPT.md` is ready for an outside search. The blog post and the Zenodo record are not started.
