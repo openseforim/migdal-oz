@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Moses Ḥayyim Luzzatto, Migdal Oz: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "Ramḥal's allegorical wedding play of the closed tower and the king's daughter: Hebrew verse with an English translation line by line. Line-aligned Hebrew and English, with the notes of the edition."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/migdal-oz/"
+repository-code: "https://github.com/openseforim/migdal-oz"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
