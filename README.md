@@ -1,11 +1,17 @@
 # Moses Ḥayyim Luzzatto (Ramḥal), *Migdal Oz*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 A reader of Ramḥal's allegorical wedding play *Migdal Oz* ("Tower of Strength"), or *Tummat Yesharim* (written about
 1727): the Hebrew verse with an English translation line by line, and the notes of the edition in Hebrew and
 English. Part of [Open Seforim](https://openseforim.org/). Candidate issue:
 [openseforim/candidates#1](https://github.com/openseforim/candidates/issues/1).
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/migdal-oz](https://openseforim.org/migdal-oz/)**
+
+- **Status:** Complete · 4 acts, 2,829 rows of verse
+- **Cite:** Moses Ḥayyim Luzzatto, *Migdal Oz*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/migdal-oz/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/migdal-oz/issues) on this repository.
+<!-- end of top block -->
 
 State on 11-Dec-2026: the whole play is translated (17 parts: part 1 by Claude in the session, parts 2–17 by 16
 Claude subagents from `BRIEF.md`). Reader: <https://openseforim.org/migdal-oz/>.
@@ -66,3 +72,7 @@ The build needs `..\openseforim-site\tools\` (the shared library `oslib.py` and 
    the translators' reports name more doubtful points, which are ⚠ notes.
 8. `RESEARCH.md` (source survey) and `BACKGROUND.md` (the reader's background page) were written 11-Dec-2026;
    the answer to `GPT-SEARCH-PROMPT.md` is in `GPT-SEARCH-ANSWER.md`, and its checked items are in `RESEARCH.md` §10. The blog post and the Zenodo record are not started.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
