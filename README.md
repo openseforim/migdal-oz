@@ -1,5 +1,7 @@
 # Moses Ḥayyim Luzzatto (Ramḥal), *Migdal Oz*: Hebrew and English
 
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
+
 A reader of Ramḥal's allegorical wedding play *Migdal Oz* ("Tower of Strength"), or *Tummat Yesharim* (written about
 1727): the Hebrew verse with an English translation line by line, and the notes of the edition in Hebrew and
 English. Part of [Open Seforim](https://openseforim.org/). Candidate issue:
