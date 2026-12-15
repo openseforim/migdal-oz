@@ -4,7 +4,7 @@ Usage: py -3.13 scripts/build_site.py              the whole reader
        py -3.13 scripts/build_site.py --show NN    print the Hebrew of part NN as the build sees it
        MAXPART=9 py -3.13 scripts/build_site.py    only parts 1-9 (while later parts are in translation)
        py -3.13 scripts/build_site.py --check NN   check part NN (counts, note calls, ⚠ marks); writes no file
-The parts that the verse readers share are in openseforim-site/tools/oslib.py ("line-aligned readers").
+The parts that the verse readers share are in the build kit, oskit.oslib (openseforim/kit) ("line-aligned readers").
 
 Inputs (in data/):
   he_all.json          from extract_hebrew.py: blocks (kind, act, scene, lines, calls)
@@ -32,8 +32,7 @@ e = html.escape
 HEADS = {"title", "act", "scene", "speaker", "stage"}
 FRONT = ["The dedication", "The story of the parable", "The speakers", "The prologue"]
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD, read_english = oslib.HEAD_LINES, oslib.read_lines
 
 
