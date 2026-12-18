@@ -94,3 +94,18 @@ WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
                 "Open Seforim",
         "url": "https://openseforim.org/migdal-oz/", "repo": "https://github.com/openseforim/migdal-oz",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
+
+# --- the names and lines of the pages (read by the build kit's play builder, oskit.play) ---
+SHORT = 'Luzzatto, Migdal Oz'
+TITLE_HTML = 'Moses Ḥayyim Luzzatto, <i>Migdal Oz</i>'
+SUBTITLE = 'Tower of Strength, or The Integrity of the Upright: a Hebrew play in verse, with an English translation line by line'
+BACKGROUND_BLURB = 'Ramḥal and his wedding play: the author, the form, the plot, the parable and the editions'
+ED_NOTE = 'note {n} of the edition'   # the name of one note of the edition
+ED_HEAD = 'The notes of the edition'
+# "About this text" of a part page; {n} is the number of verse lines
+PART_ABOUT = """{n} rows of verse. One row is one line of verse; the names of the speakers and the stage directions
+have rows of their own. References in <span class="ref">[gray brackets]</span> are the translator's identifications of
+biblical phrases, each checked against the verse. <a class="warn" href="#notes">⚠</a> marks an uncertain rendering.
+A small number is the call of a note of the edition (the notes of the manuscript, of S. D. Luzzatto and of the
+editor), given at the end of the page in Hebrew and English. Quotation marks at the start of a line are in the
+edition: they mark sayings."""
