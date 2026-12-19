@@ -9,10 +9,18 @@ abstract: "Ramḥal's allegorical wedding play of the closed tower and the king'
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/migdal-oz/"
 repository-code: "https://github.com/openseforim/migdal-oz"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Moses Hayyim Luzzatto"
+  - "Ramhal"
+  - "Hebrew drama"
+  - "allegory"
+  - "wedding play"
 doi: "10.5281/zenodo.25419273"
