@@ -92,7 +92,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
         "method": "Line-aligned Hebrew and English, with the notes of the edition.",
         "cite": "Moses Ḥayyim Luzzatto, *Migdal Oz*, Hebrew text with English translation, ed. Ezra Brand. "
                 "Open Seforim",
-        "url": "https://openseforim.org/migdal-oz/", "repo": "https://github.com/openseforim/migdal-oz",
+        "url": "https://openseforim.org/migdal-oz/", "repo": "https://github.com/openseforim/migdal-oz", "doi": "10.5281/zenodo.25419273",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # --- the names and lines of the pages (read by the build kit's play builder, oskit.play) ---
