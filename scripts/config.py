@@ -98,7 +98,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 27, "kind": "translation",
 # --- the names and lines of the pages (read by the build kit's play builder, oskit.play) ---
 SHORT = 'Luzzatto, Migdal Oz'
 TITLE_HTML = 'Moses Ḥayyim Luzzatto, <i>Migdal Oz</i>'
-SUBTITLE = 'Tower of Strength, or The Integrity of the Upright: a Hebrew play in verse, with an English translation line by line'
+SUBTITLE = 'A Hebrew play in verse, also called The Integrity of the Upright, with an English translation line by line'
 BACKGROUND_BLURB = 'Ramḥal and his wedding play: the author, the form, the plot, the parable and the editions'
 ED_NOTE = 'note {n} of the edition'   # the name of one note of the edition
 ED_HEAD = 'The notes of the edition'
