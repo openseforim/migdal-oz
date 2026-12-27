@@ -62,7 +62,7 @@ Schocken, 1934). The text is not yet compared with a scan of the 1927 edition.</
 <li><b>The notes of the edition</b> are given after the text in Hebrew and English, with their numbers. A small
 number in the text is the call of such a note. The last note of the edition explains their marks: a note that ends
 with "MS" (כ"י) is a correction from the manuscript or a note written in that manuscript (in the library of the
-Jewish Theological Seminary, New York); "Shadal" and "ed. Delitzsch" mark the notes of S. D. Luzzatto, with additions
+Jewish Theological Seminary, New York, Ms. 1286); "Shadal" and "ed. Delitzsch" mark the notes of S. D. Luzzatto, with additions
 by M. Letteris, from the end of the first edition (ed. F. Delitzsch, Leipzig 1837); the other notes are the
 editor's (Ginzburg). An addition in brackets signed "The editors" (המערכת) is by the editorial board of Dvir.</li>
 </ul>

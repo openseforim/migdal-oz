@@ -147,7 +147,7 @@ the text again. Reprints followed at Lemberg (1854, 1862), Königsberg (1860) an
 Luzzatto's three plays for the Dvir publishing house of Tel Aviv. Dvir printed them in 1927 in two forms: together
 in one volume, *Sefer ha-Maḥazot*, and each play in a book of its own. The title page of the separate *Migdal Oz*
 (ix and 142 pages) says that the text is "corrected from sources and manuscripts, with an introduction and notes".
-Ginzburg compared the Leipzig text with a manuscript in the library of the Jewish Theological Seminary in New York.
+Ginzburg compared the Leipzig text with a manuscript in the library of the Jewish Theological Seminary in New York (Ms. 1286).
 That manuscript is a later copy, not the author's own: it has a separate leaf of corrections, and notes by a writer
 who calls Letteris and Joseph Almanzi his friends. Ginzburg guessed that it had belonged to Shadal.
 

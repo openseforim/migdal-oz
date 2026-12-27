@@ -22,7 +22,7 @@ Claude subagents from `BRIEF.md`). Reader: <https://openseforim.org/migdal-oz/>.
   public-domain dump (`txt/p167/m8443.txt`, read 11-Dec-2026). The page names the source edition as Berlin: Schocken, 1934.
 - Size: 4 acts, 22 scenes, 2,829 rows of verse, 311 notes.
 - The notes: the last note (311) explains the marks. `כ"י` = corrections from the manuscript and notes written in
-  it (Jewish Theological Seminary, New York); `שד"ל`, `הוצ' ד'` = the notes of S. D. Luzzatto with additions by
+  it (Jewish Theological Seminary, New York, Ms. 1286); `שד"ל`, `הוצ' ד'` = the notes of S. D. Luzzatto with additions by
   M. Letteris, from the end of the first edition (ed. F. Delitzsch, Leipzig 1837); the others are the editor's.
 
 ## Scripts

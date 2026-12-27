@@ -106,7 +106,7 @@ example the separate volume before the collected one, or the reverse). Open ques
   himself (note 116: "שכה"י שייך אולי לשדל גופו") and, in note 71, perhaps to Almanzi ("נוסח כה"י (של אלמנצי ?)").
   Note 36 quotes a note "of the copyist" (המעתיק) who had a still earlier manuscript before him ("בכ"י היה כתוב").
   So the JTS copy is not the autograph: it is a later copy with notes by a friend of Letteris and Almanzi.
-- Shelfmark, catalogue record and images: **not found**. Searches (English and Hebrew) gave no JTS record. The
+- **Found 27-Dec-2026: JTS Ms. 1286, see §11.** The state of 11-Dec-2026 was: shelfmark, catalogue record and images: **not found**. Searches (English and Hebrew) gave no JTS record. The
   *Dizionario Biografico* (Treccani, §6) says only that many of Ramḥal's manuscript works were gathered by Ginzburg
   in the 1930s and are at the Jewish Theological Seminary. News reports in the search results (Times of Israel,
   Forward, Jewish News) speak of JTS selling a Ramḥal manuscript and a letter; they do not name *Migdal Oz*
@@ -282,7 +282,7 @@ R = read (at least the part named), C = only seen cited.
    introduction to the play (pp. I–IX).
 2. Does the 1934 Schocken anthology really carry all three plays with Ginzburg's notes, or did Project Ben-Yehuda put
    the 1927 texts under that collection? (Open a copy or its table of contents.)
-3. The JTS manuscript: shelfmark, catalogue record, images. Not found online.
+3. The JTS manuscript: shelfmark, catalogue record, images. **Answered 27-Dec-2026: Ms. 1286, see §11.**
 4. The manuscript of the 1837 edition ("codex Italicus"), and the autograph: not found.
 5. The two "missing" notes and the duplicated calls (README point 3): settled only by the 1927 scan.
 6. The meaning of "גם הפעם" in note 59 (an earlier printing?).
@@ -360,4 +360,21 @@ opened again in this session.
   as "search only" outside the United States (seen by the owner, 11-Dec-2026). No scan that opens here is known.
 - **Schirmann 1934:** GPT's evidence is the Project Ben-Yehuda transcription itself, not the printed book. Still
   not verified.
-- **JTS manuscript:** no shelfmark found by GPT either.
+- **JTS manuscript:** no shelfmark found by GPT either (found 27-Dec-2026, §11).
+
+## 11. The JTS manuscript is Ms. 1286 (27-Dec-2026)
+
+Lead: an email of Baal Shem Tov House Press (baalshemtovhouse.com). Checked here on the NLI's PDF of the microfilm, which the
+owner downloaded (`openseforim-scans/scans/ramhal-migdal-oz/jts-ms-1286_nli-ktiv_990001032520205171.pdf`, 89 pages;
+[NLI record](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001032520205171/NLI)).
+
+- The film card (PDF p. 2) reads: M. C. Luzzatto, "מגדל עז או תמת ישרים", No. 1286, Acc. 9903, filmed for the Jewish
+  Theological Seminary of America.
+- **It is the manuscript that Ginzburg used.** The leaf of corrections is there ("Corrigenda in מגדל עז", PDF pp. 5–7; his
+  note 13). The note at the foot of fol. 43r (PDF p. 50) is his note 196, with "וידידי רמה"ל". The five lines of his note 211,
+  missing in Delitzsch's edition, are on fol. 47r (PDF p. 54) and in the corrigenda (p. 53, l. 24).
+- The press names Shadal as the author of the notes in the manuscript. Ginzburg only guesses that the manuscript was his
+  (note 116). Not checked here.
+- The press also compared Vienna, Cod. hebr. 103 (§10), and gives its
+  [NLI record](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001706840205171/NLI) (not opened here).
+- Our text is not yet compared with this manuscript.
