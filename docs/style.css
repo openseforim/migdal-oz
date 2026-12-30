@@ -131,3 +131,4 @@ a.pg:hover, a.by:hover { background: var(--hl); }
 a.back { text-decoration: none; white-space: nowrap; margin-inline-end: .3em; }
 a.ed:target, .row:has(a.ed:target) { background: var(--hl); }
 html { scroll-padding-top: 7rem; }
+.he a.pg { margin-right: 0; }   /* the label stands before the Hebrew words; the space on their side is margin-inline-start above */
